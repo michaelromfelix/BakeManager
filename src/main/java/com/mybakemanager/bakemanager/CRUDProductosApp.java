@@ -24,4 +24,5 @@ public class CRUDProductosApp extends Application {
         stage.show();
     }
 
+
 }//Fin de la clase
