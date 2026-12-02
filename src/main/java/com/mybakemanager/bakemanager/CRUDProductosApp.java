@@ -23,5 +23,4 @@ public class CRUDProductosApp extends Application {
         stage.setScene(scene);
         stage.show();
     }
-
 }//Fin de la clase
