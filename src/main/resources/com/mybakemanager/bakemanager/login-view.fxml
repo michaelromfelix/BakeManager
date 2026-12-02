@@ -53,7 +53,7 @@
             <GridPane.margin>
                <Insets bottom="-95.0" />
             </GridPane.margin></Label>
-         <TextField fx:id="urlText" prefWidth="215.0" text="jdbc:mysql://localhost:3307/empresaDS3" GridPane.columnIndex="2">
+         <TextField fx:id="urlText" prefWidth="215.0" GridPane.columnIndex="2">
             <opaqueInsets>
                <Insets />
             </opaqueInsets>

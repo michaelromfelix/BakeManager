@@ -16,7 +16,6 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mybakemanager.bakemanager.CRUDProductosController">
    <children>
       <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0">
@@ -41,22 +40,28 @@
                       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
                       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
                       <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
                   </rowConstraints>
                   <children>
                       <Label text="id" GridPane.columnIndex="1" />
                       <Label text="Nombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
                       <Label text="Precio" GridPane.columnIndex="1" GridPane.rowIndex="2" />
                       <Label text="Categoria" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                      <TextField fx:id="idText" disable="true" editable="false" GridPane.columnIndex="2" />
+                      <TextField fx:id="idText" disable="true" editable="false" GridPane.columnIndex="2">
+                     <padding>
+                        <Insets top="7.0" />
+                     </padding></TextField>
                       <TextField fx:id="nombreText" GridPane.columnIndex="2" GridPane.rowIndex="1" />
                       <TextField fx:id="puestoText" GridPane.columnIndex="2" GridPane.rowIndex="2" />
                       <TextField fx:id="salarioText" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+                  <Label text="Existencias" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <TextField GridPane.columnIndex="2" GridPane.rowIndex="4" />
                   </children>
                   <VBox.margin>
                       <Insets bottom="20.0" top="20.0" />
                   </VBox.margin>
               </GridPane>
-              <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40.0">
+              <HBox alignment="CENTER" prefHeight="100.0" prefWidth="100.0" spacing="10.0">
                   <children>
             </children>
               </HBox>
