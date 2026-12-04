@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mybakemanager.bakemanager.EntradasController">
+    <children>
+        <VBox alignment="CENTER" prefHeight="500.0" prefWidth="800.0" spacing="15.0" style="-fx-background-color: #dad5ff;">
+            <padding>
+                <Insets bottom="25.0" left="40.0" right="40.0" top="25.0" />
+            </padding>
+            <children>
+                <Label text="Registro de Entradas">
+                    <font>
+                        <Font name="HP Simplified Bold Italic" size="24.0" />
+                    </font>
+                </Label>
+                <GridPane hgap="12.0" vgap="14.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="NEVER" minWidth="140.0" prefWidth="160.0" />
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" prefWidth="450.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="32.0" prefHeight="36.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="32.0" prefHeight="36.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="32.0" prefHeight="36.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="32.0" prefHeight="36.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                    <children>
+                        <Label text="Producto" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+                        <ComboBox fx:id="comboProductoEntrada" maxWidth="Infinity" promptText="Selecciona un producto" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                        <Label text="Existencias actuales" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblExistenciasActuales" text="0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+
+                        <Label text="Cantidad a sumar (int)" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtCantidadEntrada" promptText="Solo enteros (ej. 15)" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                        <Label text="Origen / Proveedor" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Label>
+                        <ComboBox fx:id="comboOrigenEntrada" editable="true" maxWidth="Infinity" promptText="Horno propio / Proveedor" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                    </children>
+                </GridPane>
+                <HBox alignment="CENTER" spacing="20.0">
+                    <padding>
+                        <Insets top="15.0" />
+                    </padding>
+                    <children>
+                        <Button fx:id="btnRegistrarEntrada" mnemonicParsing="false" onAction="#registrarEntrada" style="-fx-base: #a8efec;" text="Registrar Entrada">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Button>
+                        <Button fx:id="btnLimpiarEntrada" mnemonicParsing="false" onAction="#limpiar" style="-fx-base: #ffeebd;" text="Limpiar">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Button>
+                        <Button fx:id="btnVolverEntrada" mnemonicParsing="false" onAction="#cerrar" style="-fx-base: #f0baa6;" text="Volver">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Button>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

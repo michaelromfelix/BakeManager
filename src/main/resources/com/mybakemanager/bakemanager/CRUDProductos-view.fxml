@@ -23,7 +23,7 @@
           <children>
               <Label text="Lista de Productos">
                   <font>
-                      <Font name="Comic Sans MS" size="24.0" />
+                      <Font name="HP Simplified Bold Italic" size="28.0" />
                   </font>
                   <VBox.margin>
                       <Insets />
@@ -72,7 +72,7 @@
                         <Font size="15.0" />
                      </font></Label>
                   <TextField fx:id="existenciaText" GridPane.columnIndex="2" GridPane.rowIndex="4" />
-                  <Button fx:id="btnVentas" mnemonicParsing="false" onAction="#ventas" style="-fx-base: #d9d2ef;" text=" Ventas  " GridPane.columnIndex="3" GridPane.rowIndex="4">
+                  <Button fx:id="btnVentas" mnemonicParsing="false" onAction="#ventas" style="-fx-base: #d44dd0;" text=" Ventas  " GridPane.columnIndex="3" GridPane.rowIndex="4">
                      <font>
                         <Font name="System Bold" size="15.0" />
                      </font>
@@ -119,7 +119,7 @@
                         <Insets right="370.0" />
                      </HBox.margin>
                   </Button>
-                  <Button fx:id="btnEntradas" mnemonicParsing="false" onAction="#entradas" style="-fx-base: #d9d2ef;" text="Entradas">
+                  <Button fx:id="btnEntradas" mnemonicParsing="false" onAction="#entradas" style="-fx-base: #2d17d9;" text="Entradas">
                      <HBox.margin>
                         <Insets left="-270.0" right="-35.0" />
                      </HBox.margin>
