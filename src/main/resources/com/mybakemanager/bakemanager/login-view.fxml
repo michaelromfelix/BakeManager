@@ -53,7 +53,7 @@
             <GridPane.margin>
                <Insets bottom="-95.0" />
             </GridPane.margin></Label>
-         <TextField fx:id="urlText" prefWidth="215.0" GridPane.columnIndex="2">
+         <TextField fx:id="urlText" prefWidth="215.0" text="jdbc:mysql://b63458d9copjj8itwu7v-mysql.services.clever-cloud.com:3306/b63458d9copjj8itwu7v" GridPane.columnIndex="2">
             <opaqueInsets>
                <Insets />
             </opaqueInsets>
@@ -79,7 +79,7 @@
          </ImageView>
       </children>
    </GridPane>
-   <Button mnemonicParsing="false" text="Ingresar">
+   <Button fx:id="Btningresar" mnemonicParsing="false" onAction="#ingresar" text="Ingresar">
       <VBox.margin>
          <Insets top="25.0" />
       </VBox.margin>
